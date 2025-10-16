@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114977000103",
+    "project_id": "certamen2-16525cfc",
+    "storage_bucket": "certamen2-16525cfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114977000103:android:d2cf39dbf7f4597742a982",
+        "android_client_info": {
+          "package_name": "com.example.certamen2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSaJT1J-3eQCIgph5rl68OKZdZM4wn_uo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
